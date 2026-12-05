@@ -1,9 +1,9 @@
 {
-    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/0684202079fbec343ec03f772b72e928.jpg;md5;d773eab0709f62b0077f8112765eb6d2",
+    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/0213f017ffc1b0ffc289883771ca2c5a.jpg;md5;231915407140da7d4319728bf4266174",
     "sites": [
         {
             "key": "Doubanaaaa",
-            "name": "🐮【更新日期:20261124】🐮",
+            "name": "🐮【更新日期:20261127】🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
@@ -997,6 +997,11 @@
                 "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
             ]
         }
+    ],
+    "ads": [
+        "mozai.4gtv.tv",
+        "pv.vipwm.cc",
+        "static-mozai.4gtv.tv"
     ],
     "lives": [{
             "name": "Kimentanm",
