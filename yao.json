@@ -1,9 +1,9 @@
 {
-    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a",
+    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
     "sites": [
         {
             "key": "Doubanaaaa",
-            "name": "🐮【更新日期:20261205】🐮",
+            "name": "🐮【更新日期:20261208】🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
@@ -422,13 +422,6 @@
             "name": "🐳斗鱼┃直播🐳",
             "type": 3,
             "api": "csp_LiveAiDouYuGuard",
-            "searchable": 1,
-            "changeable": 0
-        }, {
-            "key": "LiveAiBiLi",
-            "name": "🅱️哔哩┃直播🅱️",
-            "type": 3,
-            "api": "csp_LiveAiBiLiGuard",
             "searchable": 1,
             "changeable": 0
         }, {
