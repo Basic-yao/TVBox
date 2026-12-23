@@ -1,9 +1,9 @@
 {
-    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/Basic-yao/TVBox/refs/heads/main/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
     "sites": [
         {
             "key": "Doubanaaaa",
-            "name": "🐮【更新日期:20261208】🐮",
+            "name": "🐮【更新日期:20261221】🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
@@ -524,7 +524,14 @@
             "api": "csp_AnimeAiMoDuGuard",
             "searchable": 1,
             "changeable": 0
-        }, {
+        },  {
+            "key": "BookYunTing",
+            "name": "🎃‍小云┃听书🎃",
+            "type": 3,
+            "api": "csp_BookYunTingGuard",
+            "searchable": 1,
+            "changeable": 0
+        },{
             "key": "BookHongGuo",
             "name": "🎃‍小红┃听书🎃",
             "type": 3,
